@@ -15,7 +15,7 @@ for p in glob.glob(os.path.join(d, "**", "*"), recursive=True):
         errs.append(f"{p}: script 結尾被跳脫")
     if p.endswith(".html"):
         if "G-7374EDFKBH" not in t: errs.append(f"{p}: 缺少 GA4")
-        if "仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009" not in t: errs.append(f"{p}: 缺少三行廣告")
+        if '仁禾資訊管理<br><a href="mailto:tommyliu2009@gmail.com">tommyliu2009@gmail.com</a><br>Line 帳號: tommyliu2009' not in t: errs.append(f"{p}: 缺少三行廣告")
         if "維護：仁禾資訊管理" not in t: errs.append(f"{p}: 缺少維護署名")
         if "本網站僅供參考，非政府官方網站" not in t: errs.append(f"{p}: 缺少免責聲明")
         if 'rel="canonical" href="https://sme.subsidyking.tw/' not in t: errs.append(f"{p}: canonical 錯誤")

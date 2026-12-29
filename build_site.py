@@ -246,7 +246,7 @@ GA = """<script async src="https://www.googletagmanager.com/gtag/js?id=G-7374EDF
 FOOTER = """<footer><div class="wrap">
 <p>本網站僅供參考，非政府官方網站。各項補助與貸款的資格、額度與期限，請以主管機關最新公告為準。</p>
 <div>維護：仁禾資訊管理</div>
-<div class="ad">仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>
+<div class="ad">仁禾資訊管理<br><a href="mailto:tommyliu2009@gmail.com">tommyliu2009@gmail.com</a><br>Line 帳號: tommyliu2009</div>
 </div></footer>"""
 
 def head(title, desc, url, ld, icon="favicon.svg"):
