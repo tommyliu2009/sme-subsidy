@@ -1,0 +1,47 @@
+# 中小微補助王
+
+> 整理中小微企業八年千億方案（支持及壯大中小微企業方案）的政策規劃、修法進度與現有服務，並依數位轉型、淨零轉型、通路發展、群聚共榮、新創拔尖五大策略，整理 SBIR、SIIR、CITD、單店導入、小型企業人力提升、低碳輔導、海外通路、專案貸款等中小微企業可申請的補助與貸款，附資格、額度、時程與官方來源。
+
+- 八年千億方案正式名稱：支持及壯大中小微企業方案。未來 8 年加碼投入 1,000 億元，對象全國 171.6 萬家中小微企業（占全體企業 98.9%），含 102.9 萬家微型店家。
+- 五大策略：數位轉型、淨零轉型、通路發展、群聚共榮、新創拔尖。
+- 修法進度：立法院經濟委員會 2026 年 12 月 16 日初審，尚未三讀。
+- 收錄補助、貸款與輔導：25 項，每項有完整指南頁。
+
+## 頁面
+- [首頁](https://sme.subsidyking.tw/)：三件事分清楚、五大策略、企業主現在能做什麼、需求自查、補助查詢、常見問題
+- [修法進度時間軸](https://sme.subsidyking.tw/progress.html)
+
+## 計畫完整指南
+- [小型企業創新研發計畫（中央型SBIR）](https://sme.subsidyking.tw/programs/sbir.html)（經濟部中小及新創企業署，開放中）
+- [116年度SIIR服務業創新研發計畫](https://sme.subsidyking.tw/programs/siir.html)（經濟部商業發展署，開放中）
+- [116年度協助傳統產業技術開發計畫（CITD）](https://sme.subsidyking.tw/programs/citd.html)（經濟部產業發展署，開放中）
+- [中小微企業數位轉型計畫－數位工具導入](https://sme.subsidyking.tw/programs/digital-tools.html)（經濟部中小及新創企業署，已截止）
+- [提升商業服務業營運效能強化韌性計畫－單店導入（店家申請）](https://sme.subsidyking.tw/programs/single-store.html)（經濟部商業發展署，開放中）
+- [雲市集工業館－AI工具庫點數補助](https://sme.subsidyking.tw/programs/cloud-ai.html)（經濟部產業發展署，已截止）
+- [116年度智慧雨林產業創生計畫－智慧製造領域](https://sme.subsidyking.tw/programs/rainforest-mfg.html)（經濟部中小及新創企業署，開放中）
+- [116年度智慧雨林產業創生計畫－智慧商業服務領域](https://sme.subsidyking.tw/programs/rainforest-biz.html)（經濟部商業發展署，開放中）
+- [小型企業人力提升計畫（116年度）](https://sme.subsidyking.tw/programs/small-hr.html)（勞動部勞動力發展署，開放中）
+- [116年度企業人力資源提升計畫（大人提）](https://sme.subsidyking.tw/programs/hr-upgrade.html)（勞動部勞動力發展署，開放中）
+- [中小型製造業低碳輔導計畫（115年度）](https://sme.subsidyking.tw/programs/lowcarbon.html)（經濟部產業發展署，開放中）
+- [中小微企業財務碳健檢服務](https://sme.subsidyking.tw/programs/carbon-check.html)（經濟部中小及新創企業署，已截止）
+- [ESCO節能績效保證示範推廣補助計畫](https://sme.subsidyking.tw/programs/esco.html)（經濟部中小及新創企業署／能源署，已截止）
+- [115年度動力與公用設備補助](https://sme.subsidyking.tw/programs/power-equipment.html)（經濟部能源署，開放中）
+- [115-116年「開拓海外多元市場」方案（因應美國關稅）](https://sme.subsidyking.tw/programs/overseas-market.html)（經濟部國際貿易署（外貿協會執行），開放中）
+- [115年度補助企業布建海外通路計畫](https://sme.subsidyking.tw/programs/overseas-channel.html)（經濟部國際貿易署，已截止）
+- [地方型 SBIR（地方產業創新研發推動計畫）各縣市總覽](https://sme.subsidyking.tw/programs/local-sbir.html)（各縣市政府，已截止）
+- [臺北市產業發展獎勵補助計畫（SITI，臺北市以此取代地方型SBIR）－創業/創新研發/創新加速/品牌建立等一般項目](https://sme.subsidyking.tw/programs/taipei-siti.html)（臺北市政府產業發展局，開放中）
+- [116年度企業跨域研發補助（深科技驅動中小企業跨域創新計畫）](https://sme.subsidyking.tw/programs/cross-rd.html)（經濟部中小及新創企業署，已截止）
+- [產業升級創新平台輔導計畫（TIIP）－一般計畫（產業高值、創新優化、新興育成）](https://sme.subsidyking.tw/programs/tiip.html)（經濟部產業發展署，開放中）
+- [提升產業競爭力－研發轉型支持個案補助](https://sme.subsidyking.tw/programs/rd-transform.html)（經濟部產業發展署，已截止）
+- [116年度經濟部中小及新創企業署「新創賦能中小企業升級轉型計畫」輔導案](https://sme.subsidyking.tw/programs/startup-empower.html)（經濟部中小及新創企業署，開放中）
+- [116年度U-start創新創業計畫（第一階段）](https://sme.subsidyking.tw/programs/ustart.html)（教育部青年發展署，開放中）
+- [青年創業貸款要點](https://sme.subsidyking.tw/programs/youth-loan.html)（經濟部，常設貸款）
+- [中小微企業多元發展專案貸款要點](https://sme.subsidyking.tw/programs/sme-loan.html)（經濟部，貸款受理中）
+
+## 姐妹站
+- [補助王](https://www.subsidyking.tw/)
+- [長青樂齡補助王](https://web12.subsidyking.tw/)
+- [高齡自主學習補助網](https://web33.subsidyking.tw/)
+- [網站總覽](https://home.subsidyking.tw/)
+
+維護：仁禾資訊管理
