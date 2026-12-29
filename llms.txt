@@ -10,6 +10,7 @@
 ## 頁面
 - [首頁](https://sme.subsidyking.tw/)：三件事分清楚、五大策略、企業主現在能做什麼、需求自查、補助查詢、常見問題
 - [修法進度時間軸](https://sme.subsidyking.tw/progress.html)
+- [2026 中小企業白皮書重點](https://sme.subsidyking.tw/whitepaper-2026.html)：中企署 2026 年 12 月 29 日發布。2025 年中小企業 173.9 萬家（占全體企業 98.85%）、就業 922.4 萬人（占 79.34%）、銷售額 32.4 兆元、出口額 3.8 兆元（年增 19.3%）。
 
 ## 計畫完整指南
 - [小型企業創新研發計畫（中央型SBIR）](https://sme.subsidyking.tw/programs/sbir.html)（經濟部中小及新創企業署，開放中）

@@ -126,9 +126,19 @@ section.block{background:#fff;border:1px solid var(--line);border-radius:14px;pa
 section.block h2{font-size:1.3rem;border-left:0;border-bottom:2px solid #e1e7f0;padding:0 0 4px}
 .related{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .related a{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;text-decoration:none}
+.wpstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
+.wpstat{background:#f1f6fc;border:2px solid var(--line);border-top:6px solid var(--brand);border-radius:12px;padding:10px 14px}
+.wpstat b{display:block;font-size:1.6rem;line-height:1.25;color:var(--brand2)}
+.wpstat span{display:block;font-weight:700}
+.wpstat small{display:block;color:var(--muted);font-size:.85rem}
+.wpgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:10px}
+.wpgrid .panel p{margin:0}
+.wpbanner{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;background:#fff;border:2px solid var(--line);border-left:8px solid var(--gold);border-radius:14px;padding:14px 18px}
+.wpbanner h2{margin:0 0 6px;font-size:1.4rem}
+.wpbanner p{margin:0}
 .callout{background:#fff8ea;border-left:6px solid var(--gold);padding:10px 14px;border-radius:8px;margin:12px 0}
-@media (max-width:980px){.three{grid-template-columns:1fr}.strat-grid{grid-template-columns:1fr}.check-grid{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.sisters{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){body{font-size:18px}body.large{font-size:21px}.hero h1{font-size:1.7rem}.check-grid{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr}dl{grid-template-columns:1fr}dt{margin-top:4px}.sisters{grid-template-columns:1fr}.related{grid-template-columns:1fr}section.block{padding:6px 14px 12px}
+@media (max-width:980px){.wpstats{grid-template-columns:repeat(2,1fr)}.wpgrid{grid-template-columns:1fr}.three{grid-template-columns:1fr}.strat-grid{grid-template-columns:1fr}.check-grid{grid-template-columns:repeat(3,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.sisters{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.wpstats{grid-template-columns:1fr}body{font-size:18px}body.large{font-size:21px}.hero h1{font-size:1.7rem}.check-grid{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:1fr}dl{grid-template-columns:1fr}dt{margin-top:4px}.sisters{grid-template-columns:1fr}.related{grid-template-columns:1fr}section.block{padding:6px 14px 12px}
 .tablewrap table,.tablewrap thead,.tablewrap tbody,.tablewrap tr,.tablewrap th,.tablewrap td{display:block}
 .tablewrap thead{position:absolute;left:-9999px}
 .tablewrap tr{border:1px solid var(--line);border-radius:10px;margin:0 0 10px;background:#fff}
@@ -140,7 +150,7 @@ section.block h2{font-size:1.3rem;border-left:0;border-bottom:2px solid #e1e7f0;
 <header class="top"><div class="wrap">
 <a class="brand" href="index.html">中小微補助王<small>中小微企業補助・貸款・輔導資源</small></a>
 <nav class="main" aria-label="主選單">
-<a href="index.html#three">三件事分清楚</a><a href="progress.html">修法進度</a><a href="index.html#strategy">五大策略</a><a href="index.html#check">需求自查</a><a href="index.html#list">補助查詢</a><a href="index.html#faq">常見問題</a>
+<a href="index.html#three">三件事分清楚</a><a href="progress.html">修法進度</a><a href="whitepaper-2026.html">2026 白皮書</a><a href="index.html#strategy">五大策略</a><a href="index.html#check">需求自查</a><a href="index.html#list">補助查詢</a><a href="index.html#faq">常見問題</a>
 <button type="button" class="fontbtn" id="fontbtn" aria-pressed="false">字體放大</button>
 </nav>
 </div></header>
@@ -160,6 +170,10 @@ section.block h2{font-size:1.3rem;border-left:0;border-bottom:2px solid #e1e7f0;
 <button type="submit">搜尋</button>
 </form>
 </div></div>
+
+<section id="whitepaper" style="padding:22px 0 0"><div class="wrap">
+<div class="wpbanner"><div><h2>新發布：《2026中小企業白皮書》重點</h2><p>經濟部中小及新創企業署 2026 年 12 月 29 日發布。2025 年中小企業有 173.9 萬家，就業人數 922.4 萬人，銷售額 32.4 兆元。本站整理關鍵數據、調查發現，以及企業主可以對應的補助資源。</p></div><a class="btn guide" href="whitepaper-2026.html">閱讀白皮書重點</a></div>
+</div></section>
 
 <section id="three"><div class="wrap">
 <h2>先把三件事分清楚：政策規劃、現有服務、企業申請</h2>
@@ -545,6 +559,7 @@ section.block h2{font-size:1.3rem;border-left:0;border-bottom:2px solid #e1e7f0;
 <li><a href="https://www.sme.gov.tw/article-tw-2277-15256" target="_blank" rel="noopener">中企署：116 年度中小微企業 AI 創新應用輔導計畫政府採購預告</a></li>
 <li><a href="https://www.smeai.tw/service/index" target="_blank" rel="noopener">SME AI 資源平台</a></li>
 <li><a href="https://www.sme.gov.tw/list-tw-2275" target="_blank" rel="noopener">經濟部中小及新創企業署業務消息</a></li>
+<li><a href="whitepaper-2026.html">2026 中小企業白皮書重點</a>（整理自<a href="https://www.sme.gov.tw/article-tw-2276-15471" target="_blank" rel="noopener">經濟部中小及新創企業署新聞稿：《2026中小企業白皮書》發布</a>）</li>
 <li><a href="https://www.subsidyking.tw/" target="_blank" rel="noopener">補助王</a>：各計畫的補助王詳情頁連結列在各張卡片與指南頁。</li>
 </ul>
 <p class="small">本站資料核對日：2026 年 12 月 29 日。</p>
